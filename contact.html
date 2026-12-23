@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Contact | Foodina</title>
+        <link rel="stylesheet" href="style.css">
+        <script defer src="app.js"></script>
+    </head>
+    <body>
+        <div class="topline"><span>FOODINA INOVASI RASA</span>
+            <span>Frozen food • Manufacturing • Partnership</span></div>
+        <header><a href="index.html"><img class="logo" src="assets/logo-foodina.webp" alt="Foodina Inovasi Rasa"></a><button class="nav-toggle" type="button" aria-expanded="false" aria-label="Buka menu">☰</button>
+            <nav><a class="" href="index.html">Home</a>
+                <a class="" href="about.html">About Us</a>
+                <a class="" href="products.html">Products</a>
+                <a class="" href="services.html">Our Services</a>
+                <a class="active" href="contact.html">Contact</a>
+                <a href="gerobak.html">Paket Usaha</a>
+                <a href="checkout.html"><span class="bag">▢</span> Keranjang <span id="count">0</span></a></nav>
+        </header>
+        <main>
+            <!-- Section: section -->
+            <section><small>CONTACT US</small>
+                <h1>Mari tumbuh bersama.</h1>
+                <p>Siapkan kebutuhan bisnis Anda melalui formulir berikut.</p>
+                <form id="inquiry"><label>Nama<input name="nama" required></label><label>Email<input name="email" type="email" required></label><label>Pesan<textarea name="pesan" required></textarea></label><button>Salin permintaan</button>
+                    <p id="feedback" role="status"></p></form>
+                <p class="notice">Kontak resmi belum tersedia. Formulir menyalin pesan, tidak mengirimkannya.</p></section>
+        </main>
+        <footer>
+            <div><a class="footer-brand" href="index.html"><img class="footer-logo" src="assets/logo-foodina.webp" alt="Foodina Inovasi Rasa"></a>
+                <p>Your Frozen Snack Manufacturing Partner.</p></div>
+            <div><b>Explore</b><a href="about.html">Tentang kami</a><a href="dimsum.html">Katalog dimsum</a><a href="services.html">Kemitraan</a><a href="gerobak.html">Paket usaha dimsum</a></div>
+            <div><b>Let’s grow together.</b><a href="contact.html">Hubungi tim kami ↗</a><a href="checkout.html">Keranjang belanja</a></div>
+            <div class="copyright">© 2026 Foodina Inovasi Rasa</div>
+        </footer>
+        <script>const minat=new URLSearchParams(location.search).get("minat");if(minat){document.querySelector("textarea[name=pesan]").value=minat==="paket"?"Saya ingin mengetahui harga dan isi paket gerobak + dimsum Foodina.":"Saya ingin mengetahui harga dan spesifikasi gerobak dimsum Foodina.";}</script>
+    </body>
+</html>
